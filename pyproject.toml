@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chef-system"
+version = "0.4.0"
+description = "Revision-bound local software engineering coordination"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+chef = "chefcore.__main__:main"
+
+[tool.setuptools]
+packages = ["chefcore"]
+

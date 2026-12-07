@@ -1,0 +1,7 @@
+# Review discussion for the synthetic fee calculation
+
+The release coordinator delegated fixture evaluation and acceptance-engine implementation to separate host-managed Codex agents. The fixture author asked the acceptance specialist to evaluate two expressions, the clamped floating-point difference and its proposed decimal replacement. They shared a workspace. Their model identities were not reported by the host and their messages carry no portable cryptographic attestation.
+
+The acceptance specialist independently requested a fee larger than gross, a fractional positive result and string inputs. The specialist pointed out that converting an existing binary float to Decimal preserves its representation error. Their recommendation was to withhold release on a sign or precision defect and to bind any arithmetic result to the tested revision and cases. They reviewed expressions, without running these fixture tests themselves.
+
+The fixture author's decision was to accept both test requirements. Inputs in this example are finite decimal strings in one synthetic ledger unit, using the active Decimal context. Currency-specific rounding, non-finite input validation, broker connectivity, exchange rates and a complete accounting model are outside the experiment. The native discussion is advisory. The executable demonstration preserves the independent risk-review requirement after the script passes.

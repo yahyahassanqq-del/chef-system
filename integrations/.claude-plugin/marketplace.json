@@ -1,0 +1,12 @@
+{
+  "name": "chef-local",
+  "description": "Project-local discovery for Chef System.",
+  "owner": {"name": "Chef System"},
+  "plugins": [
+    {
+      "name": "chef-system",
+      "source": "./native",
+      "description": "Inspect Chef engineering tasks and their verification evidence."
+    }
+  ]
+}

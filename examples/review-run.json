@@ -1,0 +1,267 @@
+{
+  "initial": {
+    "verdict": "BLOCKED",
+    "reasons": [
+      "Synthetic loss is clamped to zero",
+      "failed test precision",
+      "failed test loss",
+      "missing independent review risk"
+    ],
+    "scope": {
+      "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+      "ledger.py": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486"
+    }
+  },
+  "reopened": {
+    "verdict": "BLOCKED",
+    "reasons": [
+      "Synthetic loss is clamped to zero",
+      "failed test precision",
+      "failed test loss",
+      "missing independent review risk"
+    ],
+    "scope": {
+      "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+      "ledger.py": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486"
+    }
+  },
+  "after_edit": {
+    "verdict": "WITHHELD",
+    "reasons": [
+      "missing test loss",
+      "missing test precision",
+      "missing independent review risk"
+    ],
+    "scope": {
+      "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+      "ledger.py": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2"
+    }
+  },
+  "after_checks": {
+    "verdict": "WITHHELD",
+    "reasons": [
+      "missing independent review risk"
+    ],
+    "scope": {
+      "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+      "ledger.py": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2"
+    }
+  },
+  "events": [
+    {
+      "kind": "plan",
+      "time": "2026-12-02T12:14:04.074912+00:00",
+      "data": {
+        "advisory": false,
+        "authors": [
+          "coordinator"
+        ],
+        "commands": {
+          "loss": [
+            "C:\\Python314\\python.exe",
+            "-B",
+            "fx_check.py",
+            "loss"
+          ],
+          "precision": [
+            "C:\\Python314\\python.exe",
+            "-B",
+            "fx_check.py",
+            "precision"
+          ]
+        },
+        "files": [
+          "fx_check.py",
+          "ledger.py"
+        ],
+        "human": false,
+        "reviewers": [
+          "risk"
+        ]
+      },
+      "hash": "006e6495a75bff556e998003704a456eac58f81a5423e6417eca78ca20e41350"
+    },
+    {
+      "kind": "test",
+      "time": "2026-12-02T12:14:06.637722+00:00",
+      "data": {
+        "argv": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "error": null,
+        "exit": 1,
+        "name": "precision",
+        "output": "precision: expected=0.10 actual=0.09999999999999998\r\n",
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486"
+        },
+        "stable": true,
+        "truncated": false
+      },
+      "hash": "b51b2bd25d44010157cc5cecd27951baa359f8e6748f1dc5c51b1d21e799d7fa"
+    },
+    {
+      "kind": "test",
+      "time": "2026-12-02T12:14:08.988985+00:00",
+      "data": {
+        "argv": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "loss"
+        ],
+        "error": null,
+        "exit": 1,
+        "name": "loss",
+        "output": "loss: expected=-0.20 actual=0\r\n",
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486"
+        },
+        "stable": true,
+        "truncated": false
+      },
+      "hash": "162e2284663ba58723c42ad60300493b31c58fa219910e7e6d86cf8f1cb30867"
+    },
+    {
+      "kind": "finding",
+      "time": "2026-12-02T12:14:09.107109+00:00",
+      "data": {
+        "detail": "Synthetic loss is clamped to zero",
+        "id": "fee-loss",
+        "resolved": false,
+        "severity": "critical"
+      },
+      "hash": "5b01d356d89fe6ab97328d94ddc4d6d09ed282466af3fe302beceb84222cd958"
+    },
+    {
+      "kind": "decision",
+      "time": "2026-12-02T12:14:09.444706+00:00",
+      "data": {
+        "reasons": [
+          "Synthetic loss is clamped to zero",
+          "failed test precision",
+          "failed test loss",
+          "missing independent review risk"
+        ],
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486"
+        },
+        "verdict": "BLOCKED"
+      },
+      "hash": "f13c440086fe630fcfdedb4be11abeac506673c02c36368a8d1cd74fd7aceec1"
+    },
+    {
+      "kind": "decision",
+      "time": "2026-12-02T12:14:09.896426+00:00",
+      "data": {
+        "reasons": [
+          "Synthetic loss is clamped to zero",
+          "failed test precision",
+          "failed test loss",
+          "missing independent review risk"
+        ],
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486"
+        },
+        "verdict": "BLOCKED"
+      },
+      "hash": "9992a802f829a4c73122bbbec71b2da29eaa4b65d76538e3ab8f597e2015d9c3"
+    },
+    {
+      "kind": "finding",
+      "time": "2026-12-02T12:14:10.007735+00:00",
+      "data": {
+        "detail": "Signed decimal difference restored",
+        "id": "fee-loss",
+        "resolved": true,
+        "severity": "critical"
+      },
+      "hash": "40fdb0937db5db65681be009e2268cf18eda8b3fbce6e56ab53ce3a5ea233246"
+    },
+    {
+      "kind": "decision",
+      "time": "2026-12-02T12:14:10.204258+00:00",
+      "data": {
+        "reasons": [
+          "missing test loss",
+          "missing test precision",
+          "missing independent review risk"
+        ],
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2"
+        },
+        "verdict": "WITHHELD"
+      },
+      "hash": "c003a01fbc6911095dbd56c9e52e83de1af0ee5059c039fd8dda39d8e5e97e75"
+    },
+    {
+      "kind": "test",
+      "time": "2026-12-02T12:14:12.572210+00:00",
+      "data": {
+        "argv": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "error": null,
+        "exit": 0,
+        "name": "precision",
+        "output": "precision: expected=0.10 actual=0.10\r\n",
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2"
+        },
+        "stable": true,
+        "truncated": false
+      },
+      "hash": "f660e5894bb00fb953c5a7e140618c21059106927aec62709e4f209763a5aea9"
+    },
+    {
+      "kind": "test",
+      "time": "2026-12-02T12:14:14.779550+00:00",
+      "data": {
+        "argv": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "loss"
+        ],
+        "error": null,
+        "exit": 0,
+        "name": "loss",
+        "output": "loss: expected=-0.20 actual=-0.20\r\n",
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2"
+        },
+        "stable": true,
+        "truncated": false
+      },
+      "hash": "7884b7edc283010259616ae524d655f0f5656105a2a8fdfff1f91d024056bf80"
+    },
+    {
+      "kind": "decision",
+      "time": "2026-12-02T12:14:14.943496+00:00",
+      "data": {
+        "reasons": [
+          "missing independent review risk"
+        ],
+        "scope": {
+          "fx_check.py": "a044759aa4b23d7b9df95288ce59ee6350d7a3e45306e6c06ae698344cc0cbd4",
+          "ledger.py": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2"
+        },
+        "verdict": "WITHHELD"
+      },
+      "hash": "718edb6e298678ff1eb32bed335ea120e09537fd37852f87e4e146dd547fb66a"
+    }
+  ]
+}

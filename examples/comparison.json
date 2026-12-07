@@ -1,0 +1,266 @@
+[
+  {
+    "version": "seeded",
+    "profile": "single baseline",
+    "sha256": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "smoke"
+        ],
+        "exit_code": 0,
+        "stdout": "smoke: expected=1.00 actual=1.0",
+        "stderr": "",
+        "seconds": 4.73298
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 0
+  },
+  {
+    "version": "seeded",
+    "profile": "selective precision consultation (scripted)",
+    "sha256": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "smoke"
+        ],
+        "exit_code": 0,
+        "stdout": "smoke: expected=1.00 actual=1.0",
+        "stderr": "",
+        "seconds": 2.592
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "exit_code": 1,
+        "stdout": "precision: expected=0.10 actual=0.09999999999999998",
+        "stderr": "",
+        "seconds": 1.82709
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 1
+  },
+  {
+    "version": "seeded",
+    "profile": "council checklist (scripted)",
+    "sha256": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "smoke"
+        ],
+        "exit_code": 0,
+        "stdout": "smoke: expected=1.00 actual=1.0",
+        "stderr": "",
+        "seconds": 2.22983
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "exit_code": 1,
+        "stdout": "precision: expected=0.10 actual=0.09999999999999998",
+        "stderr": "",
+        "seconds": 2.90474
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "loss"
+        ],
+        "exit_code": 1,
+        "stdout": "loss: expected=-0.20 actual=0",
+        "stderr": "",
+        "seconds": 3.37801
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 2
+  },
+  {
+    "version": "seeded",
+    "profile": "adversarial boundary checklist (scripted)",
+    "sha256": "7c764990026acb391d0223dc7ba6b15056d00574f430ecde4eebd25454615486",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "loss"
+        ],
+        "exit_code": 1,
+        "stdout": "loss: expected=-0.20 actual=0",
+        "stderr": "",
+        "seconds": 2.96574
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "exit_code": 1,
+        "stdout": "precision: expected=0.10 actual=0.09999999999999998",
+        "stderr": "",
+        "seconds": 4.1514
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 2
+  },
+  {
+    "version": "corrected",
+    "profile": "single baseline",
+    "sha256": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "smoke"
+        ],
+        "exit_code": 0,
+        "stdout": "smoke: expected=1.00 actual=1.00",
+        "stderr": "",
+        "seconds": 2.5117
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 0
+  },
+  {
+    "version": "corrected",
+    "profile": "selective precision consultation (scripted)",
+    "sha256": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "smoke"
+        ],
+        "exit_code": 0,
+        "stdout": "smoke: expected=1.00 actual=1.00",
+        "stderr": "",
+        "seconds": 3.89158
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "exit_code": 0,
+        "stdout": "precision: expected=0.10 actual=0.10",
+        "stderr": "",
+        "seconds": 4.00227
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 0
+  },
+  {
+    "version": "corrected",
+    "profile": "council checklist (scripted)",
+    "sha256": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "smoke"
+        ],
+        "exit_code": 0,
+        "stdout": "smoke: expected=1.00 actual=1.00",
+        "stderr": "",
+        "seconds": 2.3832
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "exit_code": 0,
+        "stdout": "precision: expected=0.10 actual=0.10",
+        "stderr": "",
+        "seconds": 2.72543
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "loss"
+        ],
+        "exit_code": 0,
+        "stdout": "loss: expected=-0.20 actual=-0.20",
+        "stderr": "",
+        "seconds": 3.92532
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 0
+  },
+  {
+    "version": "corrected",
+    "profile": "adversarial boundary checklist (scripted)",
+    "sha256": "1da1b5578ac35f786531cd6abb4d7e6f1a841f19b1decda1d4666bda41d67eb2",
+    "checks": [
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "loss"
+        ],
+        "exit_code": 0,
+        "stdout": "loss: expected=-0.20 actual=-0.20",
+        "stderr": "",
+        "seconds": 3.11437
+      },
+      {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "-B",
+          "fx_check.py",
+          "precision"
+        ],
+        "exit_code": 0,
+        "stdout": "precision: expected=0.10 actual=0.10",
+        "stderr": "",
+        "seconds": 2.84851
+      }
+    ],
+    "real_model_calls": 0,
+    "failed_checks": 0
+  }
+]
